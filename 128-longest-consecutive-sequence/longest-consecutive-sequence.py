@@ -21,4 +21,6 @@ class Solution:
     # it is the number for which it's previous number won't exist 
     # and then keep on incrementing that number by 1 and also its streak by 1 as long as its successor exists 
     # maintain the longest Streak encountered so far 
+    # set is used cause we can check for existence in o(1) tc
+    
         
