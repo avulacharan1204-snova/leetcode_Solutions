@@ -4,20 +4,25 @@ class Solution:
         for ch in s:
             if ch.isdigit():
                 nums.append(int(ch))
-        
-        arr = sorted(set(nums))
-        n = len(arr)
-
-        if len(arr)==0:
+            
+        if len(nums) == 0:
             return -1
         else:
-            maxi = arr[n-1]
-            secondMaxi = arr[n-2]
+            maxi = -1
+            secondMaxi = -1
 
-        if maxi != secondMaxi:
-            return secondMaxi 
+            for i in range(len(nums)):
+                if nums[i]>maxi:
+                    secondMaxi = maxi
+                    maxi = nums[i]
+                elif nums[i]>secondMaxi and nums[i]<maxi:
+                    secondMaxi = nums[i]
             
-        return -1
+        
+        return secondMaxi
+
+
+            
         
 
 
