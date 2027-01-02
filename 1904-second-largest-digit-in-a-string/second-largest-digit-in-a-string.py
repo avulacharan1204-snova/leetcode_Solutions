@@ -1,5 +1,5 @@
 class Solution:
-    def secondHighest(self, s: str) -> []:
+    def secondHighest(self, s: str) -> int:
         maxi = -1
         secondMaxi = -1
 
