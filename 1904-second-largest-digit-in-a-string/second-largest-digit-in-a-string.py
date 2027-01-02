@@ -1,23 +1,17 @@
 class Solution:
     def secondHighest(self, s: str) -> []:
-        nums = []
+        maxi = -1
+        secondMaxi = -1
+
         for ch in s:
             if ch.isdigit():
-                nums.append(int(ch))
-            
-        if len(nums) == 0:
-            return -1
-        else:
-            maxi = -1
-            secondMaxi = -1
+                num = int(ch)
 
-            for i in range(len(nums)):
-                if nums[i]>maxi:
+                if num>maxi:
                     secondMaxi = maxi
-                    maxi = nums[i]
-                elif nums[i]>secondMaxi and nums[i]<maxi:
-                    secondMaxi = nums[i]
-            
+                    maxi = num
+                elif num>secondMaxi and num<maxi:
+                    secondMaxi = num
         
         return secondMaxi
 
